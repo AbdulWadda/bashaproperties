@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BashaProperties | Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <a class="logo" href="index.html">BASHA PROPERTIES</a>
+    <button class="menu-toggle" aria-label="Open navigation"
+        aria-expanded="false">☰</button>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="hardware.html">Hardware Shop</a>
+        <a href="land.html">Buy Land</a>
+        <a href="houses.html">Buy Houses</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="page-banner">
+    <h1>Contact Us</h1>
+    <p>Send BashaProperties your enquiry.</p>
+</section>
+
+<section class="section container">
+    <h2 class="section-title">Get In Touch</h2>
+    <p class="section-description">
+        Complete the form below to prepare your enquiry.
+    </p>
+
+    <form id="contactForm">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" required placeholder="Your name">
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" required placeholder="Your phone number">
+
+        <label for="service">What are you interested in?</label>
+        <select id="service" required>
+            <option value="">Choose a service</option>
+            <option value="Hardware">Hardware Products</option>
+            <option value="Land">Buying Land</option>
+            <option value="Houses">Buying Houses</option>
+            <option value="Other">Other</option>
+        </select>
+
+        <label for="message">Your Message</label>
+        <textarea id="message" required
+            placeholder="Write your enquiry here..."></textarea>
+
+        <br><br>
+        <button type="submit" class="button">Prepare Enquiry</button>
+    </form>
+</section>
+
+<footer>
+    <strong>BASHA PROPERTIES</strong>
+    <p>© 2026 BashaProperties. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
