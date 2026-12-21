@@ -317,6 +317,105 @@ nav a.active::after {
     margin-bottom: 10px;
 }
 
+/* HOUSE SHOWCASE */
+
+.sample-house {
+    max-width: 860px;
+    margin: 40px auto 0;
+    padding: 32px;
+    background: white;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--gold);
+    border-radius: 9px;
+    box-shadow: var(--shadow);
+}
+
+.sample-label {
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+}
+
+.sample-house h2 {
+    margin: 8px 0;
+    color: var(--navy);
+    font-size: 28px;
+}
+
+.sample-house p {
+    margin-bottom: 20px;
+    color: var(--muted);
+}
+
+.sample-house video {
+    display: block;
+    width: 100%;
+    max-height: 480px;
+    border-radius: 6px;
+    background: var(--navy-dark);
+}
+
+/* UGANDA NETWORK */
+
+.uganda-network {
+    margin: 45px 0;
+    padding: 55px 35px;
+    background: linear-gradient(135deg, #07172A, #102C46);
+    border: 1px solid #D9AD52;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.network-content {
+    max-width: 780px;
+    margin: auto;
+}
+
+.network-label {
+    color: #D9AD52;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.network-content h2 {
+    color: white;
+    font-size: 32px;
+    margin: 16px 0;
+}
+
+.network-content p {
+    color: #D4DFEA;
+    line-height: 1.8;
+}
+
+.network-highlight {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 25px;
+}
+
+.network-highlight strong {
+    color: #D9AD52;
+    letter-spacing: 2px;
+}
+
+.network-highlight span {
+    color: white;
+}
+
+@media (max-width: 600px) {
+    .uganda-network {
+        padding: 35px 20px;
+    }
+
+    .network-content h2 {
+        font-size: 25px;
+    }
+}
+
 /* CONTACT FORM */
 
 form {
@@ -366,6 +465,50 @@ textarea {
 
 form button {
     margin-top: 10px;
+}
+
+/* TIKTOK ENQUIRY */
+
+.tiktok-enquiry {
+    text-align: center;
+    margin-top: 30px;
+    padding: 22px;
+    background: #07172A;
+    border: 1px solid #D9AD52;
+    border-radius: 12px;
+}
+
+.tiktok-enquiry p {
+    color: white;
+    margin-bottom: 12px;
+}
+
+.tiktok-enquiry > a {
+    display: inline-block;
+    background: #D9AD52;
+    color: #07172A;
+    padding: 12px 22px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.tiktok-enquiry > a:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+.tiktok-enquiry .contact-phone {
+    color: white;
+    margin: 12px 0 18px;
+    font-size: 17px;
+}
+
+.tiktok-enquiry .contact-phone a {
+    color: #D9AD52;
+    text-decoration: none;
+    font-weight: bold;
 }
 
 /* FOOTER */
